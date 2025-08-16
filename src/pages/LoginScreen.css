@@ -1,0 +1,118 @@
+/* මුළු screen එකටම style එක */
+.login-screen {
+  height: 100vh; /* Screen එකේ සම්පූර්ණ උස ගන්නවා */
+  width: 100vw; /* Screen එකේ සම්පූර්ණ පළල ගන්නවා */
+  background: linear-gradient(140deg, #1d2b4a, #0d121f); /* Game-like dark blue gradient */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Arial', sans-serif; /* අපි පස්සේ ලස්සන font එකක් දාමු */
+}
+
+/* මැද තියෙන Login Box එක */
+.login-container {
+  background-color: rgba(19, 27, 48, 0.8); /* Dark, semi-transparent background */
+  padding: 40px;
+  border-radius: 20px;
+  border: 2px solid #3c5a99;
+  box-shadow: 0 0 25px rgba(52, 152, 219, 0.2);
+  width: 100%;
+  max-width: 400px; /* Box එකේ උපරිම පළල */
+  text-align: center;
+}
+
+/* Game එකේ Title එක */
+.game-title {
+  color: #f1c40f; /* Golden yellow color */
+  font-size: 3em; /* 3 ගුණයකින් ලොකුයි */
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+/* Input fields තියෙන group එක */
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 15px;
+  background-color: #0d121f;
+  border: 1px solid #3c5a99;
+  border-radius: 10px;
+  color: #ffffff;
+  font-size: 1em;
+}
+
+.input-group input::placeholder {
+  color: #bdc3c7;
+}
+
+/* Buttons තියෙන group එක */
+.button-group {
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* Buttons අතරේ ඉඩ */
+}
+
+/* Login Button එක */
+.login-button {
+  background-color: #f39c12; /* Orange color */
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 1.2em;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-button:hover {
+  background-color: #e67e22; /* Hover කරද්දි පාට වෙනස් වෙනවා */
+}
+
+/* Google Button එක */
+.google-button {
+  background-color: #3498db; /* Blue color */
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 1.2em;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.google-button:hover {
+  background-color: #2980b9;
+}
+
+/* Register link එක */
+.register-link {
+  margin-top: 25px;
+  color: #bdc3c7;
+}
+
+.register-link span {
+  color: #f1c40f;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Error message style */
+.error-message {
+  background-color: #e74c3c;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Disabled button style */
+.login-button:disabled {
+  background-color: #95a5a6;
+  cursor: not-allowed;
+}
